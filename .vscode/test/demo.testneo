@@ -1,0 +1,8 @@
+Navigate to https://the-internet.herokuapp.com/javascript_alerts
+Wait for 1 second
+Click on "Click for JS Alert"
+Wait for 1 second
+Verify page contains "You successfully clicked an alert"
+Click on "Click for JS Confirm"
+Wait for 1 second
+Verify page contains "You clicked: Ok"
